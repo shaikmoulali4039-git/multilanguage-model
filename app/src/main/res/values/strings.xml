@@ -3,7 +3,7 @@
     <string name="chip_text">HANDS-ON 2 · MODULE 1</string>
     <string name="title_text">Multi-Language\nSupport App</string>
     <string name="subtitle_text">One app, many languages — powered by string resources and resource qualifiers.</string>
-    <string name="greeting_text">Hello, Vishal! 👋</string>
+    <string name="greeting_text">Hello, moulali! 👋</string>
     <string name="welcome_text">Welcome to the world of internationalization. Change the language below and watch every word on this screen transform instantly.</string>
     <string name="choose_language">🌐 Choose your language</string>
     <string name="current_language">Current language: English</string>
