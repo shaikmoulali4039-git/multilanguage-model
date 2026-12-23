@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">MultiLanguageSupportApp</string>
+    <string name="chip_text">హ్యాండ్స్-ఆన్ 2 · మాడ్యూల్ 1</string>
+    <string name="title_text">బహుభాషా\nసపోర్ట్ యాప్</string>
+    <string name="subtitle_text">ఒకే యాప్, అనేక భాషలు — స్ట్రింగ్ రిసోర్సులు మరియు రిసోర్స్ క్వాలిఫైయర్లతో నడిచేది.</string>
+    <string name="greeting_text">హలో, విశాల్! 👋</string>
+    <string name="welcome_text">అంతర్జాతీయీకరణ ప్రపంచానికి స్వాగతం. కింద భాష మార్చండి, ఈ స్క్రీన్‌లోని ప్రతి పదం వెంటనే మారిపోవడం చూడండి.</string>
+    <string name="choose_language">🌐 మీ భాషను ఎంచుకోండి</string>
+    <string name="current_language">ప్రస్తుత భాష: తెలుగు</string>
+    <string name="features_title">✨ ఈ యాప్ ఏమి చూపిస్తుంది</string>
+    <string name="feature_1">📁 values, values-te, values-hi, values-es ఫోల్డర్లలో స్ట్రింగ్ రిసోర్సులు</string>
+    <string name="feature_2">📱 పరికర లోకేల్ నుండి Android అనువాదాలను ఆటోమేటిక్‌గా ఎంచుకుంటుంది</string>
+    <string name="feature_3">🔄 యాప్‌లోనే భాష మార్చే సౌకర్యం, ఎంపిక తదుపరి లాంచ్ కోసం సేవ్ అవుతుంది</string>
+    <string name="button_text">హలో చెప్పండి</string>
+    <string name="toast_text">బహుభాషా సపోర్ట్ యాప్ నుండి హలో!</string>
+    <string name="quote_text">“మరో భాష ఉండటం అంటే రెండో ఆత్మను కలిగి ఉండటమే.”</string>
+    <string name="quote_author">— చార్లెమాగ్నే</string>
+</resources>

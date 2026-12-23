@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">MultiLanguageSupportApp</string>
+    <string name="chip_text">हैंड्स-ऑन 2 · मॉड्यूल 1</string>
+    <string name="title_text">बहुभाषी\nसपोर्ट ऐप</string>
+    <string name="subtitle_text">एक ऐप, कई भाषाएँ — स्ट्रिंग रिसोर्स और रिसोर्स क्वालिफ़ायर से संचालित।</string>
+    <string name="greeting_text">नमस्ते, विशाल! 👋</string>
+    <string name="welcome_text">अंतर्राष्ट्रीयकरण की दुनिया में आपका स्वागत है। नीचे भाषा बदलें और देखें कि इस स्क्रीन का हर शब्द तुरंत बदल जाता है।</string>
+    <string name="choose_language">🌐 अपनी भाषा चुनें</string>
+    <string name="current_language">वर्तमान भाषा: हिन्दी</string>
+    <string name="features_title">✨ यह ऐप क्या दर्शाता है</string>
+    <string name="feature_1">📁 values, values-te, values-hi और values-es फ़ोल्डरों में स्ट्रिंग रिसोर्स</string>
+    <string name="feature_2">📱 Android डिवाइस लोकेल से अनुवाद अपने आप चुनता है</string>
+    <string name="feature_3">🔄 ऐप के अंदर भाषा बदलने की सुविधा, चुनाव अगली लॉन्च के लिए सेव होता है</string>
+    <string name="button_text">नमस्ते कहें</string>
+    <string name="toast_text">बहुभाषी सपोर्ट ऐप से नमस्ते!</string>
+    <string name="quote_text">“एक और भाषा होना दूसरी आत्मा पाने जैसा है।”</string>
+    <string name="quote_author">— शारलेमेन</string>
+</resources>

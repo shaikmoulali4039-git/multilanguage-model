@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">MultiLanguageSupportApp</string>
+    <string name="chip_text">HANDS-ON 2 · MODULE 1</string>
+    <string name="title_text">Multi-Language\nSupport App</string>
+    <string name="subtitle_text">One app, many languages — powered by string resources and resource qualifiers.</string>
+    <string name="greeting_text">Hello, Vishal! 👋</string>
+    <string name="welcome_text">Welcome to the world of internationalization. Change the language below and watch every word on this screen transform instantly.</string>
+    <string name="choose_language">🌐 Choose your language</string>
+    <string name="current_language">Current language: English</string>
+    <string name="features_title">✨ What this app demonstrates</string>
+    <string name="feature_1">📁 String resources in values, values-te, values-hi and values-es folders</string>
+    <string name="feature_2">📱 Android auto-selects translations from the device locale</string>
+    <string name="feature_3">🔄 In-app language switcher with the choice saved for next launch</string>
+    <string name="button_text">Say Hello</string>
+    <string name="toast_text">Hello from the Multi-Language Support App!</string>
+    <string name="quote_text">“To have another language is to possess a second soul.”</string>
+    <string name="quote_author">— Charlemagne</string>
+</resources>

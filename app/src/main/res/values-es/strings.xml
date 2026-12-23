@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">MultiLanguageSupportApp</string>
+    <string name="chip_text">PRÁCTICA 2 · MÓDULO 1</string>
+    <string name="title_text">App de Soporte\nMultilingüe</string>
+    <string name="subtitle_text">Una app, muchos idiomas: con recursos de texto y calificadores de recursos.</string>
+    <string name="greeting_text">¡Hola, Vishal! 👋</string>
+    <string name="welcome_text">Bienvenido al mundo de la internacionalización. Cambia el idioma abajo y mira cómo cada palabra de esta pantalla se transforma al instante.</string>
+    <string name="choose_language">🌐 Elige tu idioma</string>
+    <string name="current_language">Idioma actual: Español</string>
+    <string name="features_title">✨ Lo que demuestra esta app</string>
+    <string name="feature_1">📁 Recursos de texto en las carpetas values, values-te, values-hi y values-es</string>
+    <string name="feature_2">📱 Android selecciona las traducciones según el idioma del dispositivo</string>
+    <string name="feature_3">🔄 Selector de idioma en la app, con la elección guardada para el próximo inicio</string>
+    <string name="button_text">Saludar</string>
+    <string name="toast_text">¡Hola desde la App de Soporte Multilingüe!</string>
+    <string name="quote_text">“Tener otro idioma es poseer una segunda alma.”</string>
+    <string name="quote_author">— Carlomagno</string>
+</resources>
